@@ -1,0 +1,10 @@
+:root { --hijau: #198754; --hijau-tua: #146c43; --hijau-muda: #e8f5ee; }
+body { background: var(--hijau-muda); }
+.bg-hijau { background: var(--hijau); }
+.btn-primary, .btn-success { background: var(--hijau); border-color: var(--hijau); }
+.btn-primary:hover, .btn-success:hover { background: var(--hijau-tua); border-color: var(--hijau-tua); }
+.card { border: 0; border-radius: 12px; box-shadow: 0 2px 8px rgba(0,0,0,.08); }
+.card-hover:hover { transform: translateY(-4px); transition: .2s; }
+.login-box { max-width: 420px; margin: 8vh auto; }
+.table thead { background: var(--hijau); color: #fff; }
+.table thead th { background: var(--hijau); color: #fff; }
