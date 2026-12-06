@@ -2,16 +2,19 @@
 
 Proyek UAS Administrasi Digital. PHP + MySQL + Bootstrap 5 + JavaScript (tema hijau).
 
-## Cara menjalankan
-1. Jalankan Apache dan MySQL di XAMPP.
-2. Extract folder `sibel` ke `C:\xampp\htdocs\`.
-3. Buka phpMyAdmin, tab Import, pilih `database.sql`, klik Go.
-4. Buka `http://localhost/sibel/buat_admin.php` sekali, lalu hapus file tersebut.
-5. Buka `http://localhost/sibel/login.php`.
+## 🌐 Demo Online
+**Link web:** http://sibel.freehosting.dev/login.php
 
-## Akun admin
-- Username: `admin`
-- Password: `admin123`
+- Admin: `admin` / `admin123`
+- Siswa: daftar sendiri lewat "Daftar siswa"
+
+> Catatan: jika muncul peringatan antivirus (misalnya McAfee), klik **Visit anyway**. Ini hanya karena domainnya hosting gratis.
+
+## Cara menjalankan (XAMPP)
+1. Jalankan Apache dan MySQL di XAMPP.
+2. Taruh folder proyek di `C:\xampp\htdocs\sibel`.
+3. Di phpMyAdmin buat database bernama `sibel`, lalu Import `database.sql`.
+4. Buka `http://localhost/sibel/login.php`.
 
 ## Fitur
 - Login & logout (admin dan siswa)
